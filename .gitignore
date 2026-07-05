@@ -1,0 +1,25 @@
+cat > .gitignore << 'EOF'
+# Backend (Java/Maven)
+backend/target/
+backend/.mvn/
+backend/*.class
+*.jar
+
+# Frontend (Node/Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Env files (never commit secrets)
+.env
+*.env
+EOF
