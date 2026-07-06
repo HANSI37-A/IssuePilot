@@ -3,9 +3,9 @@ spring:
     name: issuepilot
 
   datasource:
-    url: ${DB_URL}
-    username: ${DB_USERNAME}
-    password: ${DB_PASSWORD}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/issuetracker_db}
+    username: ${DB_USERNAME:issuetracker}
+    password: ${DB_PASSWORD:devpassword}
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -22,4 +22,4 @@ spring:
     baseline-on-migrate: true
 
 server:
-  port: ${PORT}
+  port: ${PORT:8080}
